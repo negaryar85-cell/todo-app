@@ -1,0 +1,136 @@
+:root {
+  --bg1: #240a12;
+  --bg2: #4a1020;
+  --main: #7a1f3d;
+  --accent: #a83d5a;
+  --soft: #d98a9b;
+  --text: #f7e6eb;
+}
+@font-face{
+  font-family: "myEnglish";
+  src: url(./font/Poppins-Light.ttf);
+}
+@font-face{
+  font-family: "myPersian";
+  src: url(./font/Shabnam-Light-FD.eot);
+}
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient( 319deg, #2d0e17, #851c3f);  height: 100vh;
+  margin: auto;
+  color: var(--text);
+  font-family:"myPersian" ,"myEnglish" ;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  width: 90%;
+  border-radius: 16px;
+  margin: 24px 24px;
+  background: rgb(255, 255, 255, 0, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgb(0 0 0 / 0.35);
+}
+
+#textinput {
+  border: 1px solid #e5e5ef;
+  padding: 6px 10px;
+  border-radius: 8px;
+  width: 300px;
+  font-size: 17px ;
+}
+#title {
+  color: var(--text);
+  text-align: center;
+  font-size: 48px;
+}
+#btn {
+  background-color: var(--accent);
+  color: var(--text);
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 13px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+#btn:hover {
+  background-color: var(--main);
+}
+#textinput::placeholder {
+  color: var(--soft);
+}
+#textinput:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+li {
+  list-style: none;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 8px;
+  width: 416px;
+  height: 34px;
+  display: flex;
+  margin-bottom: 6px;
+}
+ul {
+  width: 100%;
+  padding: 0;
+}
+li span {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+}
+
+li button {
+  background: var(--soft);
+  color: transparent;
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  padding: 2px 13px;
+  margin-left: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+#textinput:hover {
+  cursor: text;
+}
+input {
+  color: #a83d5a;
+  cursor: pointer;
+}
+.done {
+  color: var(--soft);
+  text-decoration:line-through;
+  opacity: 0.6;
+}
+li input {
+  accent-color: var(--accent);
+}
+li button {
+  color: aliceblue;
+  width: 10px;
+}
+button i{
+  margin: -5px;
+
+}
+input,button{
+  font-family: inherit;
+}
+li.rtl{
+  direction: rtl;
+}
